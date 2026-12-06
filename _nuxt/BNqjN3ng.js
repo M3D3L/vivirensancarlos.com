@@ -1,0 +1,1 @@
+import{c as e,u as t}from"./DyM44yxp.js";import{Kt as n,b as r,k as i,mt as a}from"./DVRkMeDb.js";var o=i({__name:`venda-su-propiedad`,async setup(i){let o,s,c=t();return[o,s]=n(()=>e({path:`/anuncia-tu-propiedad/`,query:c.query,hash:c.hash},{redirectCode:301,replace:!0})),await o,s(),(e,t)=>(a(),r(`div`))}});export{o as default};
