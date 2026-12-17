@@ -2,6 +2,7 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
         <loc>https://vivirensancarlos.com/</loc>
+        <lastmod>2026-12-07T05:05:21Z</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://relocatetosancarlos.com/" />
         <xhtml:link rel="alternate" hreflang="es" href="https://vivirensancarlos.com/" />
         <image:image>
@@ -27,6 +28,7 @@
     </url>
     <url>
         <loc>https://vivirensancarlos.com/bienes-raices/</loc>
+        <lastmod>2026-12-13T17:10:20Z</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://relocatetosancarlos.com/real-estate/" />
         <xhtml:link rel="alternate" hreflang="es" href="https://vivirensancarlos.com/bienes-raices/" />
         <image:image>
@@ -41,6 +43,7 @@
     </url>
     <url>
         <loc>https://vivirensancarlos.com/blog/</loc>
+        <lastmod>2026-12-08T04:27:03Z</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://relocatetosancarlos.com/blog/" />
         <xhtml:link rel="alternate" hreflang="es" href="https://vivirensancarlos.com/blog/" />
         <image:image>
@@ -76,6 +79,7 @@
     </url>
     <url>
         <loc>https://vivirensancarlos.com/bienes-raices/rentas/</loc>
+        <lastmod>2026-12-07T05:50:31Z</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://relocatetosancarlos.com/real-estate/rentals/" />
         <xhtml:link rel="alternate" hreflang="es" href="https://vivirensancarlos.com/bienes-raices/rentas/" />
         <image:image>
@@ -111,6 +115,7 @@
     </url>
     <url>
         <loc>https://vivirensancarlos.com/bienes-raices/terrenos/</loc>
+        <lastmod>2026-12-07T05:05:19Z</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://relocatetosancarlos.com/real-estate/lots/" />
         <xhtml:link rel="alternate" hreflang="es" href="https://vivirensancarlos.com/bienes-raices/terrenos/" />
         <image:image>
@@ -119,6 +124,7 @@
     </url>
     <url>
         <loc>https://vivirensancarlos.com/bienes-raices/ventas/</loc>
+        <lastmod>2026-12-13T17:10:20Z</lastmod>
         <xhtml:link rel="alternate" hreflang="en" href="https://relocatetosancarlos.com/real-estate/properties/" />
         <xhtml:link rel="alternate" hreflang="es" href="https://vivirensancarlos.com/bienes-raices/ventas/" />
         <image:image>
@@ -461,9 +467,6 @@
         <image:image>
             <image:loc>https://api.vivirensancarlos.com/api/files/n8vlzyhiq8ng0ur/ahed80uxdtryrqf/9f7005a3_68b8_457e_b9f9_9d1d3d9dd1a2_2_ZYkINEXw9U.webp</image:loc>
         </image:image>
-        <image:image>
-            <image:loc>https://api.vivirensancarlos.com/api/files/_pb_users_auth_/st19vhfly1zoxh8/sc5hm_ty_yu29r_fb_rcqlam2u_dJl0fpuJjl.webp</image:loc>
-        </image:image>
     </url>
     <url>
         <loc>https://vivirensancarlos.com/blog/2025/09/19/what-is-the-cost-of-living-in-san-carlos-sonora-mx/</loc>
@@ -471,18 +474,12 @@
         <image:image>
             <image:loc>https://api.vivirensancarlos.com/api/files/69tbx0w5xgojpxx/mym77u0x6eqhndq/untitled_design_1_zx_itrg45_yy_c2S9FaecBq.webp</image:loc>
         </image:image>
-        <image:image>
-            <image:loc>https://api.vivirensancarlos.com/api/files/_pb_users_auth_/st19vhfly1zoxh8/sc5hm_ty_yu29r_fb_rcqlam2u_dJl0fpuJjl.webp</image:loc>
-        </image:image>
     </url>
     <url>
         <loc>https://vivirensancarlos.com/blog/2025/10/12/what-are-the-wifi-providers-in-san-carlos-sonora-mx/</loc>
         <lastmod>2026-11-10T06:01:07Z</lastmod>
         <image:image>
             <image:loc>https://api.vivirensancarlos.com/api/files/69tbx0w5xgojpxx/1ljaqtutzbwq562/screenshot_2025_12_20_at_4_23_f_imihw_fvp_f_ExE5kRSRgR.28PM.webp</image:loc>
-        </image:image>
-        <image:image>
-            <image:loc>https://api.vivirensancarlos.com/api/files/_pb_users_auth_/st19vhfly1zoxh8/sc5hm_ty_yu29r_fb_rcqlam2u_dJl0fpuJjl.webp</image:loc>
         </image:image>
     </url>
     <url>
@@ -512,9 +509,6 @@
         <image:image>
             <image:loc>https://api.vivirensancarlos.com/api/files/69tbx0w5xgojpxx/xg2asazpkjruhri/a_weekday_in_san_carlos_school_remote_work_and_sunsets_Nm2JE764KQ.webp</image:loc>
         </image:image>
-        <image:image>
-            <image:loc>https://api.vivirensancarlos.com/api/files/_pb_users_auth_/st19vhfly1zoxh8/sc5hm_ty_yu29r_fb_rcqlam2u_dJl0fpuJjl.webp</image:loc>
-        </image:image>
     </url>
     <url>
         <loc>https://vivirensancarlos.com/blog/2026/11/08/san-carlos-morning-relocation/</loc>
@@ -522,18 +516,12 @@
         <image:image>
             <image:loc>https://api.vivirensancarlos.com/api/files/69tbx0w5xgojpxx/tssba6a8vln61ib/san_carlos_blog_gallery_1_jusuR5EyUH.webp</image:loc>
         </image:image>
-        <image:image>
-            <image:loc>https://api.vivirensancarlos.com/api/files/_pb_users_auth_/st19vhfly1zoxh8/sc5hm_ty_yu29r_fb_rcqlam2u_dJl0fpuJjl.webp</image:loc>
-        </image:image>
     </url>
     <url>
         <loc>https://vivirensancarlos.com/blog/2026/11/18/how-to-choose-a-san-carlos-rental-around-your-family-s-weekly-routine/</loc>
         <lastmod>2026-11-19T05:32:08Z</lastmod>
         <image:image>
             <image:loc>https://api.vivirensancarlos.com/api/files/69tbx0w5xgojpxx/wiha8d4n3q1af59/how_to_choose_a_san_carlos_rental_around_your_family_s_weekly_routine_cover_4UAf6fFdgF.webp</image:loc>
-        </image:image>
-        <image:image>
-            <image:loc>https://api.vivirensancarlos.com/api/files/_pb_users_auth_/st19vhfly1zoxh8/sc5hm_ty_yu29r_fb_rcqlam2u_dJl0fpuJjl.webp</image:loc>
         </image:image>
     </url>
     <url>
@@ -545,9 +533,6 @@
         <image:image>
             <image:loc>https://api.vivirensancarlos.com/api/files/n8vlzyhiq8ng0ur/y8z0smweccxgsyk/nacapule_canyon_after_the_rain_gallery_2_zusMp2DX9Z.webp</image:loc>
         </image:image>
-        <image:image>
-            <image:loc>https://api.vivirensancarlos.com/api/files/_pb_users_auth_/eftdr8q9xuy4wkb/me3_nEVFAporMl.jpg</image:loc>
-        </image:image>
     </url>
 </urlset>
-<!-- XML Sitemap generated by @nuxtjs/sitemap v7.6.2 at 2026-12-17T04:42:19.952Z -->
+<!-- XML Sitemap generated by @nuxtjs/sitemap v7.6.2 at 2026-12-17T05:03:57.075Z -->
