@@ -1,0 +1,1 @@
+import{i as e}from"./C0OVgRgd.js";import{g as t,vn as n}from"./DVRkMeDb.js";function r(r){let i=e({dir:n(`ltr`)});return t(()=>r?.value||i.dir?.value||`ltr`)}export{r as t};
